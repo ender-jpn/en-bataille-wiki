@@ -12,13 +12,10 @@ Cavalry divisions move in mass and deploy into **two lines** before charging.
 You order attacks by area with **[Attack]**; commanders choose their targets
 inside the circle you draw.
 
-Speed is the charge's argument. Squadrons approach at the trot (about
-**4 m/s**), break into a canter (about **7 m/s**) a few hundred metres out,
-and gallop (about **10 m/s**) only for the last stretch. That last stretch is
-short, which is why the infantry's answer is timed to it: steady troops hold
-their fire to **fifty metres**, and a volley there may stop the charge
-outright. Horses also tire; a squadron that has charged, rallied and charged
-again is not the weapon it was at dawn.
+Speed is the charge's argument. Squadrons move at the trot (about
+**4 m/s**), canter (about **7 m/s**) and gallop (about **10 m/s**); the
+gallop is kept for the charge itself. Steady troops hold their fire to
+**fifty metres**, and a volley there may stop the charge outright.
 
 What the horsemen meet decides what happens:
 
@@ -31,8 +28,6 @@ What the horsemen meet decides what happens:
 - **A formed square** – see below.
 
 Cavalry can pass slowly through woods, but a charge needs open ground.
-Hedgerows and sunken lanes break a charge's momentum, and villages cannot be
-charged at all.
 
 ## Cavalry and squares
 
@@ -59,8 +54,8 @@ find you.
 
 When infantry breaks in front of cavalry, the squadrons pursue and the loss
 mounts quickly: fugitives are cut down and prisoners taken. Pursuit is brief,
-though – squadrons rally after a few hundred metres, about **300 m**, rather
-than chasing across the field, and horsemen who pursue too far, blown and
+though – squadrons rally after a short, hard pursuit rather than chasing
+across the whole field, and horsemen who pursue too far, blown and
 scattered, can themselves be cut down by fresh enemy cavalry. Keep a second
 line of cavalry in hand, as the charge itself is made in two lines, so that
 the pursuit has support and the rally has a guard.

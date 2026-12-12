@@ -31,8 +31,8 @@ can use now are shown; the rest wait under **More ▸**.
   **[Square]** forms square; **[Assault]** sends infantry in with the bayonet.
 - A unit flashes when it receives your order, with drum and bugle calls. An
   order that cannot be obeyed is refused with a red ✕ – the men are telling
-  you something, usually that they are already engaged, shaken, or too far
-  from their commander.
+  you something – for instance because they are routing or command is
+  changing hands.
 
 Pan the 2D view with **WASD** or the arrow keys (**Shift** for faster).
 **Space** pauses, **Esc** closes open windows one at a time, and **H** hides
@@ -53,12 +53,12 @@ given on the 2D map**, and no orders can be given while you are in 3D.
   stick at lower left); your view turns toward your heading, and **Shift**
   hurries. An orderly rides with you and your horse's neck is in view.
 - **Soldier's view** – you land on the ground directly below where you are
-  looking and can walk from there (**WASD** or the stick, **Shift** to run).
-  Tap the ground to move to that spot.
+  looking. Press **[Walk]** to stroll about on foot (**WASD** or the stick,
+  **Shift** to run).
 - **Telescope** – raise the glass to pick out distant regiments, their
   colours, and the generals riding with their staff.
-- **Cinematic mode** (**H**) hides the interface. Entering the Aide-de-camp or
-  Soldier's view turns it on, with a small 2D map in the corner so you do not
+- **Cinematic mode** (**H**) hides the interface. Entering the Aide-de-camp
+  view turns it on, with a small 2D map in the corner so you do not
   lose your bearings.
 
 In 3D you will see bands and drummers beside the regiments, uniforms that grow
