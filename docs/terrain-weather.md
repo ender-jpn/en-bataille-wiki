@@ -21,7 +21,7 @@ charging downhill, with more.
 
 In **woods**, formed lines open order and fight as skirmishers among the
 trees. Fire in and out of a wood is blunted, movement is slow, and cavalry
-can pass through only at a walk – a charge needs open ground. Woods are
+cannot enter woods at all and must ride round them. Woods are
 therefore a refuge for infantry and a screen for movement, but a poor place
 to try to keep a dressed line.
 
@@ -57,7 +57,7 @@ slowly afterwards.
   guns takes longer.
 - **Artillery** shoots worse in rain, and round shot buries itself in mud
   instead of bouncing through the ranks.
-- **Fire** in villages spreads more slowly, or not at all, while it rains.
+- **Fire** in villages starts and spreads more slowly while it rains.
 - **Smoke** clears faster in rain, so a wet field is, paradoxically, one
   you can see across.
 

@@ -47,10 +47,10 @@ buries itself instead of ricocheting.
 
 ## Losing and taking guns
 
-Gunners are not infantry. When enemy troops get close with no friendly line
-in between, the crew will limber up and retire if they can, or abandon the
-guns and run for shelter among their own infantry, returning when the danger
-passes. Guns left silent in the open can be **captured**: enemy infantry
+Gunners are not infantry. When enemy troops come within about thirty
+metres, the crew leave the guns where they stand and run for shelter among
+the nearest friendly infantry, returning when the danger passes. There is
+no limbering up and retiring under fire. Guns left silent in the open can be **captured**: enemy infantry
 that holds the ground around a battery for about **two minutes** takes the
 pieces, and they are counted among the trophies at the end of the day.
 Cavalry alone cannot secure guns – horsemen can scatter the crews, but

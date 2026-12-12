@@ -18,8 +18,9 @@ in the line.
 
 Men inside are hard to hit, steadier than troops in the open, and cannot be
 charged by cavalry at all. They keep firing from the edge of the buildings,
-and their ammunition lasts longer than a battalion in the line, though
-resupply falters if the enemy gets behind the village. A garrison that is
+Resupply inside a village runs at half the speed it does outside, and
+it stops altogether if the enemy gets behind the village, onto the
+friendly side. A garrison that is
 too weak for the place will be reported to you; a village held by a handful
 of shaken men is an invitation.
 
@@ -33,8 +34,8 @@ of shaken men is an invitation.
   more ruin than fortress.
 - **Burn it.** Shellfire can set a block of houses alight. Fire spreads to
   neighbouring blocks, and the garrison will leave a burning village rather
-  than stay in it – which may hand you the ground, or merely a smoking ruin
-  that neither side can use. Rain slows the spread of fire.
+  than stay in it – which may hand you the ground, or merely a burnt-out
+  ruin that gives little more cover than scrub, and will not burn again. Rain slows the spread of fire.
 
 Blocks of the village change hands one at a time, so a fight for a large
 village is a fight for each street in turn, and a garrison driven from one
@@ -44,7 +45,8 @@ end may still be holding the other.
 
 A held village anchors a line: cavalry cannot sweep through it, infantry
 must deploy to attack it, and guns must spend their time on it. It is also
-a trap for its defenders if the battle moves on – a garrison left behind
-when its army retreats will be cut off. Decide early whether a village is
+a trap for its defenders if the battle moves on – when the whole army
+retreats, a garrison holds on as rearguard for about two minutes before
+withdrawing. Decide early whether a village is
 the hinge of your position or merely a place to delay the enemy, and give
 the **[Abandon]** order in good time if it is the latter.

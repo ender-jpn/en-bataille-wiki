@@ -20,7 +20,7 @@ Commanders are not decorative. A general who rides up behind a battalion
 that is about to break can hold it together; a general who is killed shakes
 his whole command. When a division commander falls, the division is
 unsettled and a successor – his senior brigadier – takes over after about a
-**minute**, during which orders are slow to take effect. If the
+**minute**, during which the division cannot receive new orders. If the
 Commander-in-Chief falls, a wing commander succeeds him, again after a
 pause while the army absorbs the news. Keeping generals where they can see
 and be seen, without offering them to every skirmisher on the field, is

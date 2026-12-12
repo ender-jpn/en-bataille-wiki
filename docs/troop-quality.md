@@ -23,15 +23,17 @@ Elite battalions also fire differently. Guard and Grenadiers deliver
 **volleys of their own accord**, the whole battalion discharging together
 after a moment's aim, and the first volley after a silence is the heaviest
 of all. Recruits and militia do not join in volleys, ordered or otherwise;
-they keep up their own fire, and they will fire while advancing, which
-steadier troops will not do. Militia cannot assault at all – they can hold
+they keep up their own fire, and they will fire while advancing –
+steadier troops fire on the move only to answer fire at close range or
+after clear losses. Militia cannot assault at all – they can hold
 ground and shoot, but they will not go in with the bayonet.
 
 Quality tells in formation as well. Square takes about **20 seconds for
 elite troops, 30 seconds for regulars, and 45 seconds for recruits and
 militia** (see [Infantry](infantry.md)), and elite battalions wheel, relieve
 and re-form more smartly than raw ones. In woods and other broken ground,
-everyone's fire suffers, and raw troops suffer most.
+everyone's fire suffers – though militia, at home in broken ground,
+suffer only half as much.
 
 ## Standing, breaking and rallying
 
