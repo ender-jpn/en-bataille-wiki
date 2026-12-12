@@ -27,6 +27,12 @@ the field.
 - [Getting Started](getting-started.md) – deployment, orders, and the 3D view
 - [Infantry](infantry.md) – line, square, skirmishers, fire fatigue, morale
 - [Cavalry](cavalry.md) – the charge, squares, and pursuit
+- [Artillery](artillery.md) – round shot, canister, shell, and taking guns
+- [Troop Quality](troop-quality.md) – Guard to militia, and what each can do
+- [Terrain & Weather](terrain-weather.md) – ridges, woods, rain, mud and smoke
+- [Villages](villages.md) – garrisons, storming, bombardment and fire
+- [Commanders & Colours](commanders-colours.md) – generals, flags, drums and bands
+- [The 3D View](3d-view.md) – riding the field, walking it, and the telescope
 - [Version History](version-history.md) – what changed, version by version
 
 ## The battle in brief

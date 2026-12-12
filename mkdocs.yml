@@ -45,6 +45,12 @@ nav:
   - Getting Started: getting-started.md
   - Infantry: infantry.md
   - Cavalry: cavalry.md
+  - Artillery: artillery.md
+  - Troop Quality: troop-quality.md
+  - Terrain & Weather: terrain-weather.md
+  - Villages: villages.md
+  - Commanders & Colours: commanders-colours.md
+  - The 3D View: 3d-view.md
   - Version History: version-history.md
 
 extra:
