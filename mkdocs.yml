@@ -1,0 +1,54 @@
+site_name: EN BATAILLE ! Wiki
+site_description: A player's guide to EN BATAILLE !, the Napoleonic battle game where one pixel is one soldier.
+site_url: https://ender-jpn.github.io/en-bataille-wiki/
+repo_url: https://github.com/ender-jpn/en-bataille-wiki
+copyright: EN BATAILLE !
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  font: false
+
+plugins:
+  - search:
+      lang: en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Infantry: infantry.md
+  - Cavalry: cavalry.md
+  - Version History: version-history.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/itch-io
+      link: https://kiriya-san.itch.io/en-bataille
+      name: Play EN BATAILLE ! on itch.io
