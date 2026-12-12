@@ -146,8 +146,8 @@ cannot be asked to do.*
 **The gunner emperor.** Napoleon began his career as an artillery
 officer. At Waterloo he opened the battle with a grand battery of about
 eighty guns.
-*In the game: [Artillery](artillery.md) – massed guns on the wings and
-between the lines.*
+*In the game: [Artillery](artillery.md) – massing reserve artillery
+into a grand battery.*
 
 **Bouncing iron.** Roundshot skipped along the ground, cutting down
 every man in its path. The deeper the formation, the worse the toll.
