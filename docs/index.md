@@ -33,6 +33,7 @@ the field.
 - [Villages](villages.md) – garrisons, storming, bombardment and fire
 - [Commanders & Colours](commanders-colours.md) – generals, flags, drums and bands
 - [The 3D View](3d-view.md) – riding the field, walking it, and the telescope
+- [Historical Notes](historical-notes.md) – the history behind the game's workings
 - [Version History](version-history.md) – what changed, version by version
 
 ## The battle in brief
